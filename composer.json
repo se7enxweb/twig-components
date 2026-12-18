@@ -1,5 +1,5 @@
 {
-    "name": "ibexa/twig-components",
+    "name": "se7enxweb/twig-components",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
     "minimum-stability": "dev",
@@ -8,7 +8,7 @@
         "ibexa-dxp"
     ],
     "require": {
-        "php": ">=8.5",
+        "php": ">=8.4",
         "ibexa/core": "~6.0.x-dev",
         "ibexa/design-engine": "~6.0.x-dev",
         "knplabs/knp-menu": "^3.8",
@@ -78,5 +78,8 @@
     "config": {
         "sort-packages": true,
         "allow-plugins": false
+    },
+    "replace": {
+        "ibexa/twig-components": "*"
     }
 }
