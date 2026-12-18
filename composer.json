@@ -80,6 +80,6 @@
         "allow-plugins": false
     },
     "replace": {
-        "ibexa/twig-components": "*"
+        "ibexa/twig-components": "^6.0"
     }
 }
