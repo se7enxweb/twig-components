@@ -1,3 +1,26 @@
+<!-- 7x fork section -->
+# se7enxweb/twig-components
+
+**7x fork of [ibexa/twig-components](https://github.com/ibexa/twig-components) for the Exponential Platform DXP 4.6 line**, maintained by
+[7x](https://se7enx.com).
+
+- Composer package `se7enxweb/twig-components`. It replaces `ibexa/twig-components`, so every package that requires the upstream name installs
+  this fork instead.
+- It requires 7x packages (`se7enxweb/*`) only, never the upstream `ibexa/*` names.
+- Symfony comes from [7x Synergy](https://github.com/se7enxweb/synergy) `~5.4.61`, the 7x continuation of Symfony.
+- PHP >=7.4 <8.8.
+- Versions continue upstream's numbering with a fourth position: upstream 4.6.33 is followed by 4.6.33.1,
+  4.6.33.2 and so on, so a 7x release always sorts above the upstream release it replaces.
+
+```bash
+composer require se7enxweb/twig-components:^4.6.33.1
+```
+
+Issues and pull requests: https://github.com/se7enxweb/twig-components. The upstream README follows unchanged.
+
+---
+<!-- /7x fork section -->
+
 # twig-components
 
 This package is part of [Ibexa DXP](https://ibexa.co).
