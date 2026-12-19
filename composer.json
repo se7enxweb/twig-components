@@ -1,5 +1,5 @@
 {
-    "name": "ibexa/twig-components",
+    "name": "se7enxweb/twig-components",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
     "minimum-stability": "dev",
@@ -8,34 +8,27 @@
         "ibexa-dxp"
     ],
     "require": {
-        "php": ">=8.3",
-        "ibexa/core": "~5.0.x-dev",
-        "ibexa/design-engine": "~5.0.x-dev",
+        "php": ">=8.3 <8.8",
         "knplabs/knp-menu": "^3.8",
-        "symfony/asset": "^7.4",
-        "symfony/config": "^7.4",
-        "symfony/dependency-injection": "^7.4",
-        "symfony/event-dispatcher": "^7.4",
-        "symfony/http-foundation": "^7.4",
-        "symfony/http-kernel": "^7.4",
-        "symfony/ux-twig-component": "^2.32",
-        "symfony/yaml": "^7.4"
+        "se7enxweb/design-engine": "^5.0.11.1",
+        "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
+        "se7enxweb/synergy": "~7.4.28",
+        "symfony/ux-twig-component": "^2.32"
     },
     "require-dev": {
         "deptrac/deptrac": "^4",
-        "ibexa/behat": "~5.0.x-dev",
-        "ibexa/code-style": "~2.3.1",
-        "ibexa/doctrine-schema": "~5.0.x-dev",
-        "ibexa/phpstan": "~5.0.x-dev",
-        "ibexa/rector": "~5.0.x-dev",
-        "ibexa/test-core": "~5.0.x-dev",
         "matthiasnoback/symfony-config-test": "^4.3.0 || ^5.1",
         "matthiasnoback/symfony-dependency-injection-test": "^4.3.1 || ^5.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpstan/phpstan-symfony": "^2.0",
         "phpunit/phpunit": "^9.0",
-        "symfony/form": "^7.4"
+        "se7enxweb/behat": "^5.0.11.1",
+        "se7enxweb/code-style": "^2.3.1.1",
+        "se7enxweb/doctrine-schema": "^5.0.11.1",
+        "se7enxweb/phpstan": "^5.0.11.1",
+        "se7enxweb/rector": "^5.0.11.1",
+        "se7enxweb/test-core": "^5.0.11.1"
     },
     "autoload": {
         "psr-4": {
@@ -78,5 +71,8 @@
     "config": {
         "sort-packages": true,
         "allow-plugins": false
+    },
+    "replace": {
+        "ibexa/twig-components": "self.version"
     }
 }
