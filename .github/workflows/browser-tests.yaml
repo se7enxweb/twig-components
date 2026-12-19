@@ -8,6 +8,7 @@ on:
 
 jobs:
     browser-tests:
+        if: github.repository_owner == 'ibexa'
         name: "Browser tests"
         uses: ibexa/gh-workflows/.github/workflows/browser-tests.yml@main
         with:
