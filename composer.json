@@ -1,6 +1,6 @@
 {
     "name": "ibexa/twig-components",
-    "license": "(GPL-2.0-only or proprietary)",
+    "license": "GPL-2.0-or-later",
     "type": "ibexa-bundle",
     "minimum-stability": "dev",
     "prefer-stable": true,
