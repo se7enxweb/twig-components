@@ -10,6 +10,10 @@ on:
         paths:
             - "**.js"
 
+# The compile cache that ESLint 8 loads cannot load npm packages that also contain ES modules.
+env:
+    DISABLE_V8_COMPILE_CACHE: '1'
+
 jobs:
     frontend-test:
         name: Frontend build test
